@@ -1,0 +1,13 @@
+{
+  "redirects": [
+    { "source": "/home-occtv", "destination": "/", "permanent": true },
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/cctv-solutions", "destination": "/solutions.html", "permanent": true },
+    { "source": "/offsite-monitoring", "destination": "/solutions.html", "permanent": true },
+    { "source": "/access-control-solutions", "destination": "/solutions.html", "permanent": true },
+    { "source": "/clearvu-fencing", "destination": "/solutions.html", "permanent": true },
+    { "source": "/about_us", "destination": "/about.html", "permanent": true },
+    { "source": "/contact_us", "destination": "/contact.html", "permanent": true },
+    { "source": "/terms-and-conditions", "destination": "/privacy.html", "permanent": true }
+  ]
+}
